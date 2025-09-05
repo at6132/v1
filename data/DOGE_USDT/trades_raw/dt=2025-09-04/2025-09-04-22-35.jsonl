@@ -1,0 +1,18 @@
+{"symbol":"DOGE_USDT","data":[{"p":0.21482,"v":244,"T":1,"O":1,"M":2,"t":1757039703610}],"channel":"push.deal","ts":1757039703610}
+{"symbol":"DOGE_USDT","data":[{"p":0.21477,"v":25,"T":1,"O":1,"M":2,"t":1757039706580}],"channel":"push.deal","ts":1757039706580}
+{"symbol":"DOGE_USDT","data":[{"p":0.21476,"v":3050,"T":2,"O":3,"M":2,"t":1757039708566}],"channel":"push.deal","ts":1757039708566}
+{"symbol":"DOGE_USDT","data":[{"p":0.21476,"v":114,"T":2,"O":3,"M":2,"t":1757039709062}],"channel":"push.deal","ts":1757039709062}
+{"symbol":"DOGE_USDT","data":[{"p":0.21479,"v":243,"T":1,"O":1,"M":2,"t":1757039711424}],"channel":"push.deal","ts":1757039711424}
+{"symbol":"DOGE_USDT","data":[{"p":0.21468,"v":269,"T":1,"O":1,"M":2,"t":1757039719793}],"channel":"push.deal","ts":1757039719793}
+{"symbol":"DOGE_USDT","data":[{"p":0.21467,"v":3000,"T":2,"O":1,"M":2,"t":1757039720541}],"channel":"push.deal","ts":1757039720541}
+{"symbol":"DOGE_USDT","data":[{"p":0.2147,"v":108,"T":2,"O":3,"M":2,"t":1757039724636}],"channel":"push.deal","ts":1757039724636}
+{"symbol":"DOGE_USDT","data":[{"p":0.21478,"v":451,"T":1,"O":1,"M":2,"t":1757039727492}],"channel":"push.deal","ts":1757039727492}
+{"symbol":"DOGE_USDT","data":[{"p":0.21484,"v":1,"T":1,"O":3,"M":2,"t":1757039735665}],"channel":"push.deal","ts":1757039735665}
+{"symbol":"DOGE_USDT","data":[{"p":0.21484,"v":315,"T":1,"O":1,"M":2,"t":1757039735665}],"channel":"push.deal","ts":1757039735665}
+{"channel":"rs.error","data":"more than 60 seconds no response, close the channel","ts":1757039737214}
+{"channel":"rs.sub.deal","data":"success","ts":1757039737884}
+{"symbol":"DOGE_USDT","data":[{"p":0.21484,"v":14,"T":1,"O":1,"M":2,"t":1757039743032}],"channel":"push.deal","ts":1757039743032}
+{"symbol":"DOGE_USDT","data":[{"p":0.21483,"v":3016,"T":2,"O":1,"M":2,"t":1757039743180}],"channel":"push.deal","ts":1757039743180}
+{"symbol":"DOGE_USDT","data":[{"p":0.21484,"v":8,"T":1,"O":3,"M":2,"t":1757039744338}],"channel":"push.deal","ts":1757039744338}
+{"symbol":"DOGE_USDT","data":[{"p":0.21481,"v":2,"T":1,"O":1,"M":2,"t":1757039750544}],"channel":"push.deal","ts":1757039750544}
+{"symbol":"DOGE_USDT","data":[{"p":0.21474,"v":2,"T":1,"O":3,"M":1,"t":1757039759804}],"channel":"push.deal","ts":1757039759804}

@@ -1,0 +1,14 @@
+{"symbol":"DOGE_USDT","data":[{"p":0.21477,"v":1,"T":2,"O":3,"M":1,"t":1757039824805}],"channel":"push.deal","ts":1757039824805}
+{"symbol":"DOGE_USDT","data":[{"p":0.21477,"v":244,"T":2,"O":3,"M":2,"t":1757039824830}],"channel":"push.deal","ts":1757039824830}
+{"symbol":"DOGE_USDT","data":[{"p":0.21473,"v":27,"T":1,"O":1,"M":2,"t":1757039825899}],"channel":"push.deal","ts":1757039825899}
+{"symbol":"DOGE_USDT","data":[{"p":0.2147,"v":60,"T":2,"O":1,"M":2,"t":1757039829024}],"channel":"push.deal","ts":1757039829024}
+{"symbol":"DOGE_USDT","data":[{"p":0.21468,"v":56,"T":2,"O":3,"M":2,"t":1757039830820}],"channel":"push.deal","ts":1757039830820}
+{"symbol":"DOGE_USDT","data":[{"p":0.21462,"v":2002,"T":1,"O":1,"M":2,"t":1757039838503}],"channel":"push.deal","ts":1757039838503}
+{"symbol":"DOGE_USDT","data":[{"p":0.21461,"v":14,"T":2,"O":3,"M":2,"t":1757039838521}],"channel":"push.deal","ts":1757039838521}
+{"symbol":"DOGE_USDT","data":[{"p":0.21461,"v":5,"T":2,"O":3,"M":2,"t":1757039841309}],"channel":"push.deal","ts":1757039841309}
+{"symbol":"DOGE_USDT","data":[{"p":0.21461,"v":634,"T":2,"O":1,"M":2,"t":1757039845174}],"channel":"push.deal","ts":1757039845174}
+{"symbol":"DOGE_USDT","data":[{"p":0.2146,"v":1,"T":2,"O":3,"M":1,"t":1757039858806}],"channel":"push.deal","ts":1757039858806}
+{"symbol":"DOGE_USDT","data":[{"p":0.21463,"v":2000,"T":2,"O":1,"M":2,"t":1757039865390}],"channel":"push.deal","ts":1757039865390}
+{"channel":"rs.error","data":"more than 60 seconds no response, close the channel","ts":1757039867215}
+{"channel":"rs.sub.deal","data":"success","ts":1757039867918}
+{"symbol":"DOGE_USDT","data":[{"p":0.21463,"v":176,"T":2,"O":1,"M":2,"t":1757039872795}],"channel":"push.deal","ts":1757039872795}

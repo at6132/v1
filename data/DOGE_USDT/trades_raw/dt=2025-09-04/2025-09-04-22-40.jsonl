@@ -1,0 +1,4 @@
+{"symbol":"DOGE_USDT","data":[{"p":0.21442,"v":1,"T":1,"O":3,"M":1,"t":1757040002806}],"channel":"push.deal","ts":1757040002806}
+{"channel":"rs.error","data":"more than 60 seconds no response, close the channel","ts":1757040004207}
+{"channel":"rs.sub.deal","data":"success","ts":1757040004898}
+{"symbol":"DOGE_USDT","data":[{"p":0.21438,"v":1,"T":2,"O":1,"M":2,"t":1757040007629}],"channel":"push.deal","ts":1757040007629}
